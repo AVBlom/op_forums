@@ -1,10 +1,10 @@
 # Onyx Path Forum Backup
 
-This repository is a backup of the Onyx Path discusion boards as of November 8th, 2026, before they were closed. Warning to those who might want to clone it: this repo is LARGE, almost 11GB.
+This repository is a backup of the Onyx Path discusion boards as of December 6th, 2026. Warning to those who might want to clone it: this repo is LARGE, over 16GB.
 
 Files are stored in the `forum_backup` folder.
 
-If you'd like to run this yourself:
+The initial commit did not catch every thread - in particular, it missed a lot of older ones. The code in this repo catches the more recent ones; older ones were picked up in a pull request. If you want to run the original:
 
 1. Make sure you have Python 3.14 or later available.
 2. Install `uv` from [https://docs.astral.sh/uv/#installation](https://docs.astral.sh/uv/#installation).
